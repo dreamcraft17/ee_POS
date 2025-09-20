@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'app.dart';
+import 'bootstrap/splash_bootstrap.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  // Jangan init di sini supaya splash keburu tampil.
+  runApp(const SplashBootstrap());
+}
